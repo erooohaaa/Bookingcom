@@ -13,4 +13,11 @@ func main() {
 		IsActive: true,
 	}
 	fmt.Println(Rixos)
+	if err := Rixos.Validate(); err != nil {
+		fmt.Println(err)
+		return
+	}
+
+	fmt.Println("Hotel is valid")
+	fmt.Println(Rixos)
 }
